@@ -26,13 +26,13 @@ Visit [my website](https://dmechai.com/) or connect with me on:
 <sub>All commits reachable from current branches, counted once per repository.</sub>
 
 ```text
-Sunday     495 commits  █░░░░░░░░░░░░░░░░░░░    7.1%
-Monday     1075 commits  ███░░░░░░░░░░░░░░░░░   15.3%
-Tuesday    1012 commits  ███░░░░░░░░░░░░░░░░░   14.4%
-Wednesday  1232 commits  ████░░░░░░░░░░░░░░░░   17.6%
-Thursday   1171 commits  ███░░░░░░░░░░░░░░░░░   16.7%
-Friday     1196 commits  ███░░░░░░░░░░░░░░░░░   17.1%
-Saturday   832 commits  ██░░░░░░░░░░░░░░░░░░   11.9%
+Sunday     495 commits  █░░░░░░░░░░░░░░░░░░░    7.0%
+Monday     1075 commits  ███░░░░░░░░░░░░░░░░░   15.2%
+Tuesday    1012 commits  ███░░░░░░░░░░░░░░░░░   14.3%
+Wednesday  1232 commits  ███░░░░░░░░░░░░░░░░░   17.4%
+Thursday   1219 commits  ███░░░░░░░░░░░░░░░░░   17.3%
+Friday     1199 commits  ███░░░░░░░░░░░░░░░░░   17.0%
+Saturday   832 commits  ██░░░░░░░░░░░░░░░░░░   11.8%
 ```
 
 <sub>GitHub-detected languages.</sub>
@@ -41,7 +41,7 @@ Saturday   832 commits  ██░░░░░░░░░░░░░░░░�
 Python       14 repos  ███████████████░░░░░   73.7%
 Shell        12 repos  █████████████░░░░░░░   63.2%
 HTML         11 repos  ████████████░░░░░░░░   57.9%
-JavaScript    9 repos  █████████░░░░░░░░░░░   47.4%
+JavaScript   10 repos  ███████████░░░░░░░░░   52.6%
 Dockerfile    8 repos  ████████░░░░░░░░░░░░   42.1%
 CSS           6 repos  ██████░░░░░░░░░░░░░░   31.6%
 TypeScript    3 repos  ███░░░░░░░░░░░░░░░░░   15.8%
