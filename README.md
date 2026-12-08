@@ -26,45 +26,37 @@ Visit [my website](https://dmechai.com/) or connect with me on:
 <sub>All commits reachable from current branches, counted once per repository.</sub>
 
 ```text
-Sunday     508 commits  █░░░░░░░░░░░░░░░░░░░    7.1%
-Monday     1075 commits  ███░░░░░░░░░░░░░░░░░   15.1%
-Tuesday    1012 commits  ███░░░░░░░░░░░░░░░░░   14.2%
-Wednesday  1232 commits  ███░░░░░░░░░░░░░░░░░   17.3%
-Thursday   1219 commits  ███░░░░░░░░░░░░░░░░░   17.1%
-Friday     1235 commits  ███░░░░░░░░░░░░░░░░░   17.3%
-Saturday   838 commits  ██░░░░░░░░░░░░░░░░░░   11.8%
+Sunday     180 commits  ██░░░░░░░░░░░░░░░░░░   11.6%
+Monday     269 commits  ███░░░░░░░░░░░░░░░░░   17.3%
+Tuesday    212 commits  ███░░░░░░░░░░░░░░░░░   13.6%
+Wednesday  253 commits  ███░░░░░░░░░░░░░░░░░   16.3%
+Thursday   260 commits  ███░░░░░░░░░░░░░░░░░   16.7%
+Friday     282 commits  ████░░░░░░░░░░░░░░░░   18.1%
+Saturday   100 commits  █░░░░░░░░░░░░░░░░░░░    6.4%
 ```
 
 <sub>GitHub-detected languages.</sub>
 
 ```text
-Python       14 repos  ███████████████░░░░░   73.7%
-Shell        13 repos  ██████████████░░░░░░   68.4%
-HTML         11 repos  ████████████░░░░░░░░   57.9%
-JavaScript   10 repos  ███████████░░░░░░░░░   52.6%
+Python       13 repos  ██████████████░░░░░░   68.4%
+Shell        12 repos  █████████████░░░░░░░   63.2%
+HTML         10 repos  ███████████░░░░░░░░░   52.6%
+JavaScript    9 repos  █████████░░░░░░░░░░░   47.4%
 Dockerfile    8 repos  ████████░░░░░░░░░░░░   42.1%
 CSS           6 repos  ██████░░░░░░░░░░░░░░   31.6%
-TypeScript    3 repos  ███░░░░░░░░░░░░░░░░░   15.8%
-Go            2 repos  ██░░░░░░░░░░░░░░░░░░   10.5%
-Swift         2 repos  ██░░░░░░░░░░░░░░░░░░   10.5%
+TypeScript    2 repos  ██░░░░░░░░░░░░░░░░░░   10.5%
 Astro          1 repo  █░░░░░░░░░░░░░░░░░░░    5.3%
+Go             1 repo  █░░░░░░░░░░░░░░░░░░░    5.3%
+PureBasic      1 repo  █░░░░░░░░░░░░░░░░░░░    5.3%
 ```
 
 <details>
-<summary>11 more languages</summary>
+<summary>3 more languages</summary>
 
 ```text
-Java              1 repo  █░░░░░░░░░░░░░░░░░░░    7.1%
-Kotlin            1 repo  █░░░░░░░░░░░░░░░░░░░    7.1%
-Makefile          1 repo  █░░░░░░░░░░░░░░░░░░░    7.1%
-NSIS              1 repo  █░░░░░░░░░░░░░░░░░░░    7.1%
-Objective-C       1 repo  █░░░░░░░░░░░░░░░░░░░    7.1%
-Objective-C++     1 repo  █░░░░░░░░░░░░░░░░░░░    7.1%
-PowerShell        1 repo  █░░░░░░░░░░░░░░░░░░░    7.1%
-PureBasic         1 repo  █░░░░░░░░░░░░░░░░░░░    7.1%
-Ruby              1 repo  █░░░░░░░░░░░░░░░░░░░    7.1%
-SCSS              1 repo  █░░░░░░░░░░░░░░░░░░░    7.1%
-Vue               1 repo  █░░░░░░░░░░░░░░░░░░░    7.1%
+SCSS      1 repo  ██░░░░░░░░░░░░░░░░░░    7.7%
+Swift     1 repo  ██░░░░░░░░░░░░░░░░░░    7.7%
+Vue       1 repo  ██░░░░░░░░░░░░░░░░░░    7.7%
 ```
 
 </details>
