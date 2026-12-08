@@ -71,8 +71,8 @@ Vue       1 repo  ██░░░░░░░░░░░░░░░░░░  
 <table>
 <tbody>
 <tr>
-<td width="50%" align="left" valign="top"><strong><a href="https://github.com/dmechai/frontloom">frontloom</a></strong><br><sub>Self-hosted, code-informed frontend design workspace: analyze page types, write functional briefs, and iterate on visual designs.</sub>
-<br><br><img alt="JavaScript" src="assets/featured/e716c5c602b6056b82755f4079155c97994a277c7c61c35b8293e2b76b854429.svg"></td>
+<td width="50%" align="left" valign="top"><strong><a href="https://github.com/dmechai/frontloom">frontloom</a></strong><br><sub>Front Loom - 界面焕新</sub>
+<br><br><img alt="1 Stars" src="assets/featured/8db51016d495212822bf56f20fbf6fecea979af456d555c413b31ed621fae816.svg"> <img alt="JavaScript" src="assets/featured/e716c5c602b6056b82755f4079155c97994a277c7c61c35b8293e2b76b854429.svg"></td>
 <td width="50%" align="left" valign="top"><strong><a href="https://github.com/dmechai/memetools">memetools</a></strong><br><sub>meme (split from external)</sub></td>
 </tr>
 </tbody>
