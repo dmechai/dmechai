@@ -72,7 +72,7 @@ Vue       1 repo  ██░░░░░░░░░░░░░░░░░░  
 <tbody>
 <tr>
 <td width="50%" align="left" valign="top"><strong><a href="https://github.com/dmechai/frontloom">frontloom</a></strong><br><sub>Front Loom - 界面焕新</sub>
-<br><br><img alt="1 Stars" src="assets/featured/8db51016d495212822bf56f20fbf6fecea979af456d555c413b31ed621fae816.svg"> <img alt="JavaScript" src="assets/featured/e716c5c602b6056b82755f4079155c97994a277c7c61c35b8293e2b76b854429.svg"></td>
+<br><br><img alt="1 Stars" src="assets/featured/8db51016d495212822bf56f20fbf6fecea979af456d555c413b31ed621fae816.svg"> <img alt="Python" src="assets/featured/b55fee837bdc8a14f41cd0206e7a93654304528db3f58ec22bf0c9f8caf0c3aa.svg"></td>
 <td width="50%" align="left" valign="top"><strong><a href="https://github.com/dmechai/memetools">memetools</a></strong><br><sub>meme (split from external)</sub></td>
 </tr>
 </tbody>
