@@ -26,37 +26,37 @@ Visit [my website](https://dmechai.com/) or connect with me on:
 <sub>All commits reachable from current branches, counted once per repository.</sub>
 
 ```text
-Sunday     215 commits  ██░░░░░░░░░░░░░░░░░░   11.6%
-Monday     297 commits  ███░░░░░░░░░░░░░░░░░   16.1%
-Tuesday    291 commits  ███░░░░░░░░░░░░░░░░░   15.8%
-Wednesday  320 commits  ███░░░░░░░░░░░░░░░░░   17.3%
-Thursday   311 commits  ███░░░░░░░░░░░░░░░░░   16.8%
-Friday     303 commits  ███░░░░░░░░░░░░░░░░░   16.4%
-Saturday   109 commits  █░░░░░░░░░░░░░░░░░░░    5.9%
+Sunday     215 commits  ██░░░░░░░░░░░░░░░░░░   11.2%
+Monday     297 commits  ███░░░░░░░░░░░░░░░░░   15.5%
+Tuesday    291 commits  ███░░░░░░░░░░░░░░░░░   15.2%
+Wednesday  320 commits  ███░░░░░░░░░░░░░░░░░   16.7%
+Thursday   369 commits  ████░░░░░░░░░░░░░░░░   19.3%
+Friday     315 commits  ███░░░░░░░░░░░░░░░░░   16.4%
+Saturday   109 commits  █░░░░░░░░░░░░░░░░░░░    5.7%
 ```
 
 <sub>GitHub-detected languages.</sub>
 
 ```text
-Python       13 repos  ██████████████░░░░░░   68.4%
-Shell        12 repos  █████████████░░░░░░░   63.2%
-HTML         10 repos  ███████████░░░░░░░░░   52.6%
-JavaScript    9 repos  █████████░░░░░░░░░░░   47.4%
-Dockerfile    8 repos  ████████░░░░░░░░░░░░   42.1%
-CSS           6 repos  ██████░░░░░░░░░░░░░░   31.6%
-TypeScript    2 repos  ██░░░░░░░░░░░░░░░░░░   10.5%
-Astro          1 repo  █░░░░░░░░░░░░░░░░░░░    5.3%
-Go             1 repo  █░░░░░░░░░░░░░░░░░░░    5.3%
-PureBasic      1 repo  █░░░░░░░░░░░░░░░░░░░    5.3%
+Python       14 repos  ██████████████░░░░░░   70.0%
+Shell        12 repos  ████████████░░░░░░░░   60.0%
+HTML         11 repos  ███████████░░░░░░░░░   55.0%
+JavaScript   10 repos  ██████████░░░░░░░░░░   50.0%
+Dockerfile    8 repos  ████████░░░░░░░░░░░░   40.0%
+CSS           7 repos  ███████░░░░░░░░░░░░░   35.0%
+TypeScript    2 repos  ██░░░░░░░░░░░░░░░░░░   10.0%
+Astro          1 repo  █░░░░░░░░░░░░░░░░░░░    5.0%
+Go             1 repo  █░░░░░░░░░░░░░░░░░░░    5.0%
+PureBasic      1 repo  █░░░░░░░░░░░░░░░░░░░    5.0%
 ```
 
 <details>
 <summary>3 more languages</summary>
 
 ```text
-SCSS      1 repo  ██░░░░░░░░░░░░░░░░░░    7.7%
-Swift     1 repo  ██░░░░░░░░░░░░░░░░░░    7.7%
-Vue       1 repo  ██░░░░░░░░░░░░░░░░░░    7.7%
+SCSS      1 repo  █░░░░░░░░░░░░░░░░░░░    7.1%
+Swift     1 repo  █░░░░░░░░░░░░░░░░░░░    7.1%
+Vue       1 repo  █░░░░░░░░░░░░░░░░░░░    7.1%
 ```
 
 </details>
