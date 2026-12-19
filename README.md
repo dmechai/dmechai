@@ -72,8 +72,8 @@ Vue       1 repo  █░░░░░░░░░░░░░░░░░░░  
 <tbody>
 <tr>
 <td width="50%" align="left" valign="top"><strong><a href="https://github.com/dmechai/frontloom">frontloom</a></strong><br><sub>Front Loom - 界面焕新</sub>
-<br><sub>•&nbsp; · Inventory real pages from source and turn the findings into editable page briefs.</sub>
-<br><sub>•&nbsp; · Approve page designs, then review the proposed implementation diff before applying it.</sub>
+<br><sub>•&nbsp; Inventory real pages from source and turn the findings into editable page briefs.</sub>
+<br><sub>•&nbsp; Approve page designs, then review the proposed implementation diff before applying it.</sub>
 <br><br><img alt="1 Stars" src="assets/featured/8db51016d495212822bf56f20fbf6fecea979af456d555c413b31ed621fae816.svg"> <img alt="Python" src="assets/featured/b55fee837bdc8a14f41cd0206e7a93654304528db3f58ec22bf0c9f8caf0c3aa.svg"></td>
 <td width="50%" align="left" valign="top"><strong><a href="https://github.com/dmechai/memetools">memetools</a></strong><br><sub>meme (split from external)</sub></td>
 </tr>
