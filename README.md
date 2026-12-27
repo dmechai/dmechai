@@ -75,16 +75,21 @@ Vue       1 repo  █░░░░░░░░░░░░░░░░░░░  
 <br><sub>•&nbsp; Inventory real pages from source and turn the findings into editable page briefs.</sub>
 <br><sub>•&nbsp; Approve page designs, then review the proposed implementation diff before applying it.</sub>
 <br><br><img alt="1 Stars" src="assets/featured/8db51016d495212822bf56f20fbf6fecea979af456d555c413b31ed621fae816.svg"> <img alt="Python" src="assets/featured/b55fee837bdc8a14f41cd0206e7a93654304528db3f58ec22bf0c9f8caf0c3aa.svg"></td>
-<td width="50%" align="left" valign="top"><strong><a href="https://github.com/dmechai/memetools">memetools</a></strong><br><sub>meme (split from external)</sub></td>
+<td width="50%" align="left" valign="top"><strong><a href="https://github.com/dmechai/memetools">memetools</a></strong><br><sub>meme (split from external)</sub>
+<br><sub>•&nbsp; Recognize copied Solana and EVM token addresses in the browser.</sub>
+<br><sub>•&nbsp; Compare public pool data across networks before opening GMGN.</sub>
+<br><br><img alt="JavaScript" src="assets/featured/e716c5c602b6056b82755f4079155c97994a277c7c61c35b8293e2b76b854429.svg"></td>
 </tr>
 </tbody>
 <tbody>
 <tr>
 <td width="50%" align="left" valign="top"><strong><a href="https://github.com/dmechai/newvps">newvps</a></strong><br><sub>Ubuntu / Debian 新 VPS 的交互式初始化脚本，配置系统更新、防火墙和 fail2ban。</sub>
+<br><sub>•&nbsp; Set up unattended security updates, UFW and SSH protection on Ubuntu or Debian.</sub>
+<br><sub>•&nbsp; Keep existing sign-in methods during setup and choose trusted SSH sources interactively.</sub>
 <br><br><img alt="Shell" src="assets/featured/c5f6dbffb555f517f5bb7a606a1e88d2dfe81ba7b7922e30f33be2d25fefa263.svg"></td>
 <td width="50%" align="left" valign="top"><strong><a href="https://github.com/dmechai/oriel-nft">oriel-nft</a></strong><br><sub>Oriel NFT is a self-hosted AI art studio for creating coherent NFT collections from a reference image.</sub>
-<br><sub>•&nbsp; Explore art directions from a reference image and lock in a consistent style.</sub>
-<br><sub>•&nbsp; Export generated images, NFT metadata, and rarity statistics.</sub>
+<br><sub>•&nbsp; Explore three art directions from one reference and lock a master image.</sub>
+<br><sub>•&nbsp; Review a trial batch before exporting PNGs, metadata and rarity statistics.</sub>
 <br><br><img alt="Python" src="assets/featured/b55fee837bdc8a14f41cd0206e7a93654304528db3f58ec22bf0c9f8caf0c3aa.svg"> <img alt="MIT" src="assets/featured/2634612d7b31af8396801daf3ff0ed56787de9f4c962d69b2c4139c3316ee7ff.svg"></td>
 </tr>
 </tbody>
