@@ -26,24 +26,24 @@ Visit [my website](https://dmechai.com/) or connect with me on:
 <sub>All commits reachable from current branches, counted once per repository.</sub>
 
 ```text
-Sunday     181 commits  ██░░░░░░░░░░░░░░░░░░   10.4%
-Monday     288 commits  ███░░░░░░░░░░░░░░░░░   16.5%
-Tuesday    306 commits  ████░░░░░░░░░░░░░░░░   17.5%
-Wednesday  239 commits  ███░░░░░░░░░░░░░░░░░   13.7%
-Thursday   297 commits  ███░░░░░░░░░░░░░░░░░   17.0%
-Friday     311 commits  ████░░░░░░░░░░░░░░░░   17.8%
-Saturday   123 commits  █░░░░░░░░░░░░░░░░░░░    7.0%
+Sunday     181 commits  ██░░░░░░░░░░░░░░░░░░   10.1%
+Monday     288 commits  ███░░░░░░░░░░░░░░░░░   16.1%
+Tuesday    306 commits  ███░░░░░░░░░░░░░░░░░   17.1%
+Wednesday  239 commits  ███░░░░░░░░░░░░░░░░░   13.4%
+Thursday   339 commits  ████░░░░░░░░░░░░░░░░   19.0%
+Friday     311 commits  ███░░░░░░░░░░░░░░░░░   17.4%
+Saturday   123 commits  █░░░░░░░░░░░░░░░░░░░    6.9%
 ```
 
 <sub>GitHub-detected languages.</sub>
 
 ```text
-Python       14 repos  ███████████████░░░░░   73.7%
-HTML         11 repos  ████████████░░░░░░░░   57.9%
+Python       15 repos  ████████████████░░░░   78.9%
+HTML         12 repos  █████████████░░░░░░░   63.2%
+JavaScript   11 repos  ████████████░░░░░░░░   57.9%
 Shell        11 repos  ████████████░░░░░░░░   57.9%
-JavaScript   10 repos  ███████████░░░░░░░░░   52.6%
 Dockerfile    8 repos  ████████░░░░░░░░░░░░   42.1%
-CSS           6 repos  ██████░░░░░░░░░░░░░░   31.6%
+CSS           7 repos  ███████░░░░░░░░░░░░░   36.8%
 TypeScript    2 repos  ██░░░░░░░░░░░░░░░░░░   10.5%
 Astro          1 repo  █░░░░░░░░░░░░░░░░░░░    5.3%
 Go             1 repo  █░░░░░░░░░░░░░░░░░░░    5.3%
@@ -54,9 +54,9 @@ PureBasic      1 repo  █░░░░░░░░░░░░░░░░░░
 <summary>3 more languages</summary>
 
 ```text
-SCSS      1 repo  █░░░░░░░░░░░░░░░░░░░    7.1%
-Swift     1 repo  █░░░░░░░░░░░░░░░░░░░    7.1%
-Vue       1 repo  █░░░░░░░░░░░░░░░░░░░    7.1%
+SCSS      1 repo  █░░░░░░░░░░░░░░░░░░░    6.7%
+Swift     1 repo  █░░░░░░░░░░░░░░░░░░░    6.7%
+Vue       1 repo  █░░░░░░░░░░░░░░░░░░░    6.7%
 ```
 
 </details>
